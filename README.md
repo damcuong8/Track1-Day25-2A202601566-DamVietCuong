@@ -94,13 +94,13 @@ $$\rightarrow \text{Gợi ý của Model: } \mathbf{OUTCOME}; \text{ quyết đ�
 
 ### 2. Mẫu Số Sống Còn & Vùng Giá
 
-$$\text{Cost/Release} = \frac{\text{Tổng chi phí tháng}}{\text{Số release cuối cùng}} = \frac{\$584,08}{1.000} = \mathbf{\$0,5841} \quad (\approx 15.194 \text{ ₫/release})$$
+$$\text{Cost/Release} = \frac{\text{Tổng chi phí tháng}}{\text{Số release cuối cùng}} = \frac{\$584,08}{1.000} = \mathbf{\$0,5841} \quad (\approx 15.186 \text{ ₫/release})$$
 
 ```
 [ Giá trị trần: $1,05 ] ────── [ GIÁ TEST: $0,99 ] ────── [ Giá sàn kỹ thuật: $1,7523 (3×) ]
 ```
 
-* **Giá sàn ($3 \times \text{Cost/Release}$):** **$1,7523** (~45.558 ₫).
+* **Giá sàn ($3 \times \text{Cost/Release}$):** **$1,7523** (~45.559 ₫).
 * **Giá test hiện tại:** **$0,99** (~25.740 ₫) $\rightarrow$ **Bội số: 1,69×**, không đạt chuẩn $3\times$.
 * **Gross Margin:** $\mathbf{41,00\%}$, không đạt ngưỡng an toàn 60%.
 * **Breakeven auto-pass:** $\mathbf{90,64\%}$ để đạt GM 60%; hiện tại chỉ **85%**.
